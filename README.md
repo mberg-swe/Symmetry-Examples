@@ -21,7 +21,8 @@ Examples are numbered by chapter in the lecture notes.
 - **4.1 Three masses and springs:** [Mathematica](Mathematica_notebooks/triangle_representation_matrices.nb) · [PDF](Mathematica_notebooks/triangle_representation_matrices.pdf)
 - **4.2 Particle on a ring:** [Mathematica](Mathematica_notebooks/six_site_ring.nb) · [PDF](Mathematica_notebooks/six_site_ring.pdf)
 - **11.1 Rotation from spin:** [Mathematica](Mathematica_notebooks/L_from_sigma.nb) · [PDF](Mathematica_notebooks/L_from_sigma.pdf)
-- **12.1 Roots and weights for a three-level system:** *to appear*
+- **12.1 A few matrix products in $𝔰𝔩(3)$:** [Mathematica](Mathematica_notebooks/sl3_matrix_practice.nb) · [PDF](Mathematica_notebooks/sl3_matrix_practice.pdf)
+- **12.2 Roots and weights for a three-level system:** [Mathematica](Mathematica_notebooks/three_levels_roots_weights.nb) · [PDF](Mathematica_notebooks/three_levels_roots_weights.pdf)
 - **13.1 Exchange energies for two spins:** *to appear*
 - **16.1 Lorentz vs. fractional linear transformations:** [Video](https://youtu.be/f2J3M99XijI) · [Mathematica](Mathematica_notebooks/sl_from_so.nb) · [PDF](Mathematica_notebooks/sl_from_so.pdf)
 - **16.2 Representing a Lie algebra by differential operators:** [Mathematica](Mathematica_notebooks/Differential_operators_from_algebra_SL_2.nb) · [PDF](Mathematica_notebooks/Differential_operators_from_algebra_SL_2.pdf)
