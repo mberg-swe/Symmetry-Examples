@@ -37,3 +37,7 @@ Examples are numbered by chapter in the lecture notes.
 
 - **Student guide:** [PDF](python_string_diagrams/student_guide.pdf)
 - **The 29 Python notebooks discussed in the Student guide:** [python_string_diagrams](python_string_diagrams/)
+
+## Notes
+
+- **Symmetry Networks: Introduction to Tensor Categories** (optional notes for students): [PDF](notes/symmetry_networks.pdf)
