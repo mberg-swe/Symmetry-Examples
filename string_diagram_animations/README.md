@@ -34,9 +34,13 @@ Each animation shows two equations above the pictures: first applied to elements
 
 <img src="character_4_75_with_eqs.gif" alt="Trace and character" width="432">
 
+### Only the relative position of boxes matters
+
+<img src="relative_position_17_7_with_eqs.gif" alt="Only the relative position of boxes matters" width="908">
+
 ### Interchange law
 
-<img src="interchange_17_8_with_eqs.gif" alt="Interchange law" width="505">
+<img src="interchange_17_9_with_eqs.gif" alt="Interchange law" width="505">
 
 ### Associativity
 
