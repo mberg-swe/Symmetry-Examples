@@ -6,7 +6,10 @@ Recommended: read the Outlook (Ch.19) first, at least superficially.
 
 <img src="string_diagram_animations/dual_map_2_92_with_eqs.gif" alt="String diagram animation: the two ways of bending a map give the same dual map" width="616">
 
-More animations, with their equations: [string_diagram_animations](string_diagram_animations/README.md)
+More animations, with their equations ([all on one page](string_diagram_animations/README.md)):
+
+- [21 animations of pictures printed in the lecture notes](string_diagram_animations/README.md#pictures-from-the-lecture-notes)
+- [11 additional animations](string_diagram_animations/README.md#additional-animations), with examples from the lectures
 
 ## Mathematica notebooks
 

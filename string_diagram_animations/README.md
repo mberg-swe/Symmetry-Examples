@@ -2,6 +2,11 @@
 
 Each animation shows two equations above the pictures: first applied to elements, then as an equation of maps.
 
+The animations come in two groups:
+
+- [Pictures from the lecture notes](#pictures-from-the-lecture-notes) (21): animations of pictures printed in the lecture notes.
+- [Additional animations](#additional-animations) (11): examples from the lectures, and pictures the lecture notes do not draw.
+
 ## Pictures from the lecture notes
 
 These animations move between pictures that are printed in the lecture notes.
