@@ -4,8 +4,8 @@ Each animation shows two equations above the pictures: first applied to elements
 
 The animations come in two groups:
 
-- [Pictures from the lecture notes](#pictures-from-the-lecture-notes) (21): animations of pictures printed in the lecture notes.
-- [Additional animations](#additional-animations) (11): examples from the lectures, and pictures the lecture notes do not draw.
+- [Pictures from the lecture notes](#pictures-from-the-lecture-notes) (22): animations of pictures printed in the lecture notes.
+- [Additional animations](#additional-animations) (10): examples from the lectures, and pictures the lecture notes do not draw.
 
 ## Pictures from the lecture notes
 
@@ -87,6 +87,10 @@ These animations move between pictures that are printed in the lecture notes.
 
 <img src="pentagon_recouplings_19_30_with_eqs.gif" alt="Pentagon identity as recouplings of a tree" width="900">
 
+### Hexagon as recouplings and exchanges of a tree
+
+<img src="hexagon_recouplings_19_39_with_eqs.gif" alt="Hexagon as recouplings and exchanges of a tree" width="744">
+
 ### Crossing and its inverse
 
 <img src="crossing_inverse_19_41_with_eqs.gif" alt="Crossing and its inverse" width="499">
@@ -106,10 +110,6 @@ These pictures are added to the lecture notes: examples from the lectures, and s
 ### Trace of two maps composed with the flip
 
 <img src="trace_with_flip_4_72_with_eqs.gif" alt="Trace of two maps composed with the flip" width="586">
-
-### Hexagon as recouplings and exchanges of a tree
-
-<img src="hexagon_recouplings_19_39_with_eqs.gif" alt="Hexagon as recouplings and exchanges of a tree" width="744">
 
 ### Dense coding simplified, as a quantum circuit
 

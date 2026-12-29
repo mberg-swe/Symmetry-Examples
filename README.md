@@ -8,8 +8,8 @@ Recommended: read the Outlook (Ch.19) first, at least superficially.
 
 More animations, with their equations ([all on one page](string_diagram_animations/README.md)):
 
-- [21 animations of pictures printed in the lecture notes](string_diagram_animations/README.md#pictures-from-the-lecture-notes)
-- [11 additional animations](string_diagram_animations/README.md#additional-animations), with examples from the lectures
+- [22 animations of pictures printed in the lecture notes](string_diagram_animations/README.md#pictures-from-the-lecture-notes)
+- [10 additional animations](string_diagram_animations/README.md#additional-animations), with examples from the lectures
 
 ## Mathematica notebooks
 
